@@ -1,5 +1,4 @@
-# 💫 About Me:
-AI Engineer | Data Analyst
+# AI Engineer | Data Analyst
 
 
 ## 🌐 Socials:
